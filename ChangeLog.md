@@ -1,8 +1,8 @@
 # ChangeLog
 
-## Unreleased
+## v1.2.1
 
-**Released: WiP**
+**Released: 2026-12-11**
 
 - Dropped support for Python 3.10.
   ([#56](https://github.com/davep/ngdb.py/pull/56))
