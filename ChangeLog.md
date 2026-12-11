@@ -6,6 +6,8 @@
 
 - Dropped support for Python 3.10.
   ([#56](https://github.com/davep/ngdb.py/pull/56))
+- Added a missing character to the `make_dos_like` mapping.
+  ([#59](https://github.com/davep/ngdb.py/pull/59))
 
 ## v1.2.0
 
