@@ -18,6 +18,8 @@ nav:
       - library-contents/reader.md
       - library-contents/seealso.md
       - library-contents/types.md
+  - Change Log: changelog.md
+  - License: license.md
 
 watch:
   - src/ngdb

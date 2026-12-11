@@ -72,8 +72,8 @@ a small tool that will open a guide and prints its title:
 ## Navigating a guide
 
 Three methods exist for navigating a guide:
-[`goto_first`][ngdb.NortonGuide.goto_first], [`goto`][ngdb.NortonGuide.goto]
-and [`skip`][ngdb.NortonGuide.skip]. As you may imagine, `goto_first` goes
+[`goto_first`][ngdb.guide.NortonGuide.goto_first], [`goto`][ngdb.guide.NortonGuide.goto]
+and [`skip`][ngdb.guide.NortonGuide.skip]. As you may imagine, `goto_first` goes
 to the first entry in a guide, `goto` goes to an entry at a specific byte
 offset in the guide, and `skip` skips the current entry.
 
@@ -93,7 +93,7 @@ Here's a simple example of all of this in action:
 
 While that example is fine for illustrating the [`NGEOF`][ngdb.NGEOF]
 exception, really it would make more sense to use the
-[`eof`][ngdb.NortonGuide.eof] property:
+[`eof`][ngdb.guide.NortonGuide.eof] property:
 
 ```python
 --8<-- "docs/examples/navigate_guide_better.py"
@@ -104,7 +104,7 @@ exception, really it would make more sense to use the
 The most important content of a Norton Guide is its [entries][ngdb.Entry].
 These come in two varieties, [short entries][ngdb.Short] and [long
 entries][ngdb.Long]. An entry is loaded using
-[`load`][ngdb.NortonGuide.load] and the correct type of entry will be
+[`load`][ngdb.guide.NortonGuide.load] and the correct type of entry will be
 returned.
 
 Here is an example of walking through a guide and printing out the types of

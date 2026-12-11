@@ -35,7 +35,7 @@ def not_eof(meth: Callable[..., EOFResult]) -> Callable[..., EOFResult]:
 
     This decorator is used as part of [`NortonGuide`][ngdb.NortonGuide], to
     decorate functions that should test for being
-    [`eof`][ngdb.NortonGuide.eof] before the work of the method is done. If
+    [`eof`][ngdb.guide.NortonGuide.eof] before the work of the method is done. If
     the guide is `eof` [`NGEOF`][ngdb.types.NGEOF] will be raised.
     """
 
@@ -97,7 +97,7 @@ class NortonGuide:
             of the file. This means it can be used as a fast initial filter.
             To see if a file is *really* a Norton Guide open it with
             [`NortonGuide`][ngdb.NortonGuide] and check
-            [`is_a`][ngdb.NortonGuide.is_a].
+            [`is_a`][ngdb.guide.NortonGuide.is_a].
 
             Also keep in mind that even the existence of the file isn't
             taken into account.
